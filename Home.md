@@ -1,3 +1,3 @@
 Welcome to the wildstar-quest-log-improved wiki!
 
-Latest release: 15.0
+Latest release: 15.1
